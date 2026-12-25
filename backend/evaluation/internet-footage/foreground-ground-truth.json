@@ -1,0 +1,140 @@
+{
+  "recordings": [
+    {
+      "file": "recordings/motorway-a40.mp4",
+      "camera": "Motorway A40",
+      "authorized": true,
+      "cloud_allowed": false,
+      "source": "Sounds of Changes, Motorway A40 – on bridge above the traffic, CC BY 3.0; excerpt from TrafficLens",
+      "sha256": "187a32530cc72f2f1c186e69521b1e7ed3ee039bce20f46a52915ee6a0e820de"
+    },
+    {
+      "file": "recordings/street-aisle.mp4",
+      "camera": "Parking lot",
+      "authorized": true,
+      "cloud_allowed": false,
+      "source": "Intel Corporation IoT DevKit sample-videos, person-bicycle-car-detection, CC BY 4.0; excerpt from TrafficLens",
+      "sha256": "a84a4fdca55fc1c74724982252733dfd53b4163fcfb5bdfa8cdcf1297ba5537e"
+    },
+    {
+      "file": "recordings/switchgear-inspection.mp4",
+      "camera": "Switchgear",
+      "authorized": true,
+      "cloud_allowed": false,
+      "source": "TetraBOT InspecSafe-V1, CC BY 4.0; transcoded excerpt from PlantBot",
+      "sha256": "148ad575a415fb232e4094a80dd4137dbc733bece27299aa0dd04ae97d1dae5d"
+    },
+    {
+      "file": "recordings/equipment-valve.mp4",
+      "camera": "Valve",
+      "authorized": true,
+      "cloud_allowed": false,
+      "source": "TetraBOT InspecSafe-V1, CC BY 4.0; transcoded excerpt from PlantBot",
+      "sha256": "ec45d7135ddcdd3766ec91082f8ab713c3f907567986d476ebe4cb687e63860e"
+    }
+  ],
+  "queries": [
+    {
+      "id": "C01",
+      "query": "red",
+      "language": "en-IN",
+      "expected": {
+        "camera": "Motorway A40",
+        "start_ms": 11000,
+        "end_ms": 16500
+      },
+      "filters": {
+        "camera": "Motorway A40"
+      }
+    },
+    {
+      "id": "C02",
+      "query": "white",
+      "language": "en-IN",
+      "expected": {
+        "camera": "Parking lot",
+        "start_ms": 14000,
+        "end_ms": 19500
+      },
+      "filters": {
+        "camera": "Parking lot"
+      }
+    },
+    {
+      "id": "C05",
+      "query": "red",
+      "language": "en-IN",
+      "expected": {
+        "camera": "Motorway A40",
+        "start_ms": 11000,
+        "end_ms": 16500
+      },
+      "filters": {}
+    },
+    {
+      "id": "C06",
+      "query": "white",
+      "language": "en-IN",
+      "expected": {
+        "camera": "Parking lot",
+        "start_ms": 14000,
+        "end_ms": 19500
+      },
+      "filters": {}
+    },
+    {
+      "id": "C07",
+      "query": "purple",
+      "language": "en-IN",
+      "expected": null,
+      "filters": {
+        "camera": "Parking lot",
+        "min_score": 0.02
+      }
+    },
+    {
+      "id": "C08",
+      "query": "red",
+      "language": "en-IN",
+      "expected": null,
+      "filters": {
+        "camera": "Motorway A40",
+        "start_ms": 0,
+        "end_ms": 3000,
+        "min_score": 0.02
+      }
+    },
+    {
+      "id": "F09",
+      "query": "change",
+      "language": "en-IN",
+      "expected": {
+        "camera": "Parking lot",
+        "start_ms": 14000,
+        "end_ms": 19500
+      },
+      "filters": {
+        "camera": "Parking lot"
+      }
+    },
+    {
+      "id": "F10",
+      "query": "change",
+      "language": "en-IN",
+      "expected": null,
+      "filters": {
+        "camera": "Valve"
+      }
+    },
+    {
+      "id": "F11",
+      "query": "change",
+      "language": "en-IN",
+      "expected": null,
+      "filters": {
+        "camera": "Switchgear"
+      }
+    }
+  ],
+  "voice_samples": []
+}

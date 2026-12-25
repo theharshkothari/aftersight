@@ -1,0 +1,37 @@
+{
+  "recordings": [
+    {
+      "file": "recordings/entrance.mp4",
+      "camera": "Entrance",
+      "authorized": false,
+      "cloud_allowed": false
+    },
+    {
+      "file": "recordings/reception.mp4",
+      "camera": "Reception",
+      "authorized": false,
+      "cloud_allowed": false
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q01",
+      "query": "A red bag on the reception counter",
+      "language": "en-IN",
+      "expected": {"camera": "Reception", "start_ms": 4000, "end_ms": 8000}
+    },
+    {
+      "id": "Q02",
+      "query": "લાલ બેગ ક્યાં છે?",
+      "language": "gu-IN",
+      "expected": {"camera": "Reception", "start_ms": 4000, "end_ms": 8000}
+    },
+    {
+      "id": "Q03",
+      "query": "A yellow bicycle",
+      "language": "en-IN",
+      "expected": null
+    }
+  ],
+  "voice_samples": []
+}

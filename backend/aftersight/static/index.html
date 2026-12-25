@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AfterSight · Recording workspace</title>
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="/mark.svg" alt=""><span>AfterSight</span></div>
+  <div class="status" id="engine-status">Connecting…</div>
+</header>
+<main>
+  <div class="workspace-heading"><div><div class="eyebrow">RECORDING WORKSPACE</div><h1>Search what your cameras saw.</h1><p>Search indexed recordings, then inspect the evidence.</p></div><button id="refresh" class="secondary">Refresh sources</button></div>
+  <div id="mode-note" class="notice" role="status"></div>
+  <div class="layout">
+    <aside>
+      <section class="panel">
+        <h2>Add a recording</h2>
+        <form id="upload-form">
+          <label for="camera">Camera label</label><input id="camera" maxlength="80" value="Camera 01" required>
+          <label for="file">Video file</label><input id="file" type="file" accept=".mp4,.mov,.mkv,.webm" required>
+          <label class="check"><input id="authorized" type="checkbox" required> I have permission to process this footage.</label>
+          <button type="submit" id="upload">Index recording</button>
+          <p class="small" id="upload-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="divider"></div>
+        <h3>Record from your camera</h3>
+        <p class="small">Record a local clip, then index it. No live monitoring.</p>
+        <video id="camera-preview" autoplay muted playsinline hidden></video>
+        <button id="record-camera" type="button" class="secondary">Record 15-second clip</button>
+        <p class="small" id="recording-status"></p>
+      </section>
+      <section class="panel"><h2>Indexed sources <span class="count" id="source-count">0</span></h2><div id="sources"><p class="small">No recordings indexed.</p></div></section>
+    </aside>
+    <section class="panel main-panel">
+      <form id="search-form">
+        <div class="search-head"><h2>Evidence search</h2><select id="language" aria-label="Query language"><option value="en-IN">English</option></select></div>
+        <div class="query-line"><input id="query" placeholder="Describe an event or object…" maxlength="1000" required><button id="voice" type="button" class="secondary">Voice</button><button id="search" type="submit">Search</button></div>
+        <div class="filters"><label>Camera<select id="search-camera"><option value="">All cameras</option></select></label><label>From (seconds)<input id="from" type="number" min="0" step=".1" placeholder="Any"></label><label>To (seconds)<input id="to" type="number" min="0" step=".1" placeholder="Any"></label></div>
+        <label class="check"><input id="cloud-query" type="checkbox"> Allow query text or microphone audio to be processed by Sarvam.</label>
+        <label class="check"><input id="cloud-frames" type="checkbox"> Allow selected evidence frames to be sent to Sarvam for verification.</label>
+      </form>
+      <div class="divider"></div>
+      <div class="result-head"><h2>Search results</h2><span class="small" id="result-status" role="status" aria-live="polite">Waiting for a query</span></div>
+      <div id="results" class="results">
+        <div class="empty"><div class="empty-icon">⌕</div><h3>Find a moment in your recordings</h3><p>Index an authorized recording and enter a search query.</p></div>
+      </div>
+    </section>
+  </div>
+</main>
+<dialog id="clip-dialog"><div class="dialog-heading"><h2 id="clip-title">Evidence clip</h2><button id="close-dialog" class="secondary">Close</button></div><video id="clip-player" controls playsinline></video><p class="small">Clip boundaries are relative to the original recording. Review the context before drawing conclusions.</p></dialog>
+<script src="/app.js" defer></script>
+</body>
+</html>

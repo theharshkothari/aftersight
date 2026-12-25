@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+data/
+backend/data/
+generated/
+*.sqlite3*
+.pytest_cache/
+*.mp4.part
+
+# Local evaluation media and generated evidence remain private unless explicitly reviewed.
+backend/evaluation/internet-footage/recordings/
+backend/evaluation/internet-footage/evidence/
+backend/evaluation/internet-footage/*-report.json
+
+# Locally generated examples and reports.
+backend/examples/
+backend/evaluation/internet-footage/*regression-log.txt
