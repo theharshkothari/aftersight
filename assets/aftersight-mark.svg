@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AfterSight lens mark">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A6FFF0"/><stop offset="1" stop-color="#36B8FF"/></linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#0A111B"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#2A4354"/>
+  <path d="M44 24H24v20M84 24h20v20M24 84v20h20m40 0h20V84" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 64Q64 28 101 64Q64 100 27 64Z" fill="none" stroke="#E9FFF9" stroke-width="4"/>
+  <circle cx="64" cy="64" r="18" fill="#102B37" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="64" cy="64" r="7" fill="#A6FFF0"/>
+  <path d="M64 37v8m0 38v8M37 64h8m38 0h8" stroke="#6EEBD7" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+  <circle cx="98" cy="30" r="3.5" fill="#80F6DE"/>
+</svg>

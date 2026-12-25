@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" role="img" aria-labelledby="title desc">
+<title id="title">AfterSight — Search what your cameras saw.</title>
+<desc id="desc">A minimalist optical lens and focus brackets, with a visual search timeline. AfterSight is a multilingual video intelligence research project.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080E17"/><stop offset=".55" stop-color="#101D2B"/><stop offset="1" stop-color="#07121C"/></linearGradient>
+  <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A6FFF0"/><stop offset="1" stop-color="#36B8FF"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#2ABAA7" stop-opacity=".20"/><stop offset="1" stop-color="#2ABAA7" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#A1C3D4" stroke-opacity=".065"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="408" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="410" fill="url(#bg)"/>
+  <rect width="1200" height="410" fill="url(#grid)"/>
+  <ellipse cx="934" cy="177" rx="340" ry="285" fill="url(#glow)"/>
+  <path d="M0 331H1200" stroke="#294353" stroke-width="1"/>
+  <g transform="translate(57 45)">
+    <rect x="0" y="0" width="58" height="58" rx="14" fill="#0B1420" stroke="#3C6D77"/>
+    <path d="M20 10H10v10m28-10h10v10M10 38v10h10m18 0h10V38" fill="none" stroke="url(#a)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M12 29Q29 13 46 29Q29 45 12 29Z" fill="none" stroke="#E9FFF9" stroke-width="1.7"/>
+    <circle cx="29" cy="29" r="8" fill="#122A36" stroke="#71FADE" stroke-width="1.4"/>
+    <circle cx="29" cy="29" r="3.2" fill="#A6FFF0"/>
+    <text x="76" y="25" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#D3E9EB" letter-spacing="2.2">AFTERSIGHT</text>
+    <text x="76" y="44" font-family="monospace" font-size="10" fill="#89A5B5" letter-spacing="1">VISUAL INTELLIGENCE</text>
+  </g>
+  <text x="54" y="192" font-family="Helvetica,Arial,sans-serif" font-size="81" font-weight="700" letter-spacing="-5" fill="#F5FBFF">After<tspan fill="url(#a)">Sight</tspan><tspan fill="#F5FBFF">.</tspan></text>
+  <text x="59" y="242" font-family="Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#DDE9EF" letter-spacing="-0.5">Search what your cameras saw.</text>
+  <text x="60" y="275" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#99B0BF">Multilingual video retrieval. Evidence, not guesswork.</text>
+  <g transform="translate(878 160)">
+    <circle r="127" fill="#08141F" fill-opacity=".54" stroke="#325D68" stroke-width="1"/>
+    <circle r="111" fill="none" stroke="#68E5D5" stroke-opacity=".30" stroke-width="1.5" stroke-dasharray="3 7"/>
+    <circle r="91" fill="none" stroke="#6B95AC" stroke-opacity=".42" stroke-width="1"/>
+    <path d="M-78 -101H-101v23m179-23h23v23M-101 78v23h23m156 0h23V78" fill="none" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M-99 0Q0 -87 99 0Q0 87-99 0Z" fill="#0B2833" stroke="#C9FCF5" stroke-width="3"/>
+    <circle r="44" fill="#0B1726" stroke="url(#a)" stroke-width="2.5"/>
+    <circle r="33" fill="none" stroke="#65D8DA" stroke-opacity=".7" stroke-width="1"/>
+    <path d="M0-44L24-22L44 0L24 22L0 44L-24 22L-44 0L-24-22Z" fill="#347D84" fill-opacity=".26" stroke="#55BAB7" stroke-opacity=".7"/>
+    <circle r="14" fill="#A6FFF0"/><circle r="5" fill="#FFFFFF"/>
+    <path d="M-130 0h22m216 0h22M0-130v22m0 216v22" stroke="#87DBE4" stroke-opacity=".6"/>
+    <circle cx="98" cy="-98" r="4" fill="#79F9D8"/>
+  </g>
+  <g transform="translate(1040 46)">
+    <text font-family="monospace" font-size="10" letter-spacing="1" fill="#6BBDBA">FRAME INDEX</text>
+    <text y="19" font-family="monospace" font-size="11" fill="#9DB3C4">01 / 02 / 03</text>
+    <path d="M0 35H99" stroke="#35576B"/>
+    <rect y="45" width="15" height="4" rx="2" fill="#447383"/><rect x="21" y="45" width="15" height="4" rx="2" fill="#447383"/><rect x="42" y="45" width="15" height="4" rx="2" fill="#7FF5DB"/><rect x="63" y="45" width="15" height="4" rx="2" fill="#447383"/>
+  </g>
+  <g font-family="monospace" font-size="13" letter-spacing=".7">
+    <text x="60" y="365" fill="#A6FFF0">01</text><text x="89" y="365" fill="#AEC4D0">CAPTURE</text>
+    <path d="M172 360h41l-6-5m6 5-6 5" stroke="#497D88" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="234" y="365" fill="#A6FFF0">02</text><text x="263" y="365" fill="#AEC4D0">INDEX</text>
+    <path d="M333 360h41l-6-5m6 5-6 5" stroke="#497D88" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="394" y="365" fill="#A6FFF0">03</text><text x="423" y="365" fill="#AEC4D0">RETRIEVE</text>
+    <path d="M508 360h41l-6-5m6 5-6 5" stroke="#497D88" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="569" y="365" fill="#A6FFF0">04</text><text x="598" y="365" fill="#AEC4D0">VERIFY</text>
+  </g>
+  <rect x="874" y="345" width="265" height="30" rx="6" fill="#0A1925" stroke="#38616A"/>
+  <circle cx="890" cy="360" r="3.5" fill="#82F4DE"/>
+  <text x="903" y="364" font-size="10" font-family="monospace" fill="#B5DACE" letter-spacing=".4">SARVAM AI · HACKATHON 2026</text>
+</g>
+<rect x="1" y="1" width="1198" height="408" rx="24" fill="none" stroke="#2A4354" stroke-width="2"/>
+</svg>
